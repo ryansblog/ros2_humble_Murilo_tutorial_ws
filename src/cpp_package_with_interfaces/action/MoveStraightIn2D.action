@@ -1,0 +1,9 @@
+# MoveStraightIn2D.action from https://ros2-tutorial.readthedocs.io
+# (Goal)     Attempts to move from initial position (0,0,0) to `desired_position`.
+# (Result)   Returns `final_position` achieved.
+# (Feedback) Feedback is the Euclidean distance to the desired position.
+geometry_msgs/Point desired_position
+---
+geometry_msgs/Point final_position
+---
+float64 distance
